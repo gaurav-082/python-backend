@@ -1,0 +1,4 @@
+employee_id,name,age,department,salary,experience,annual_salary,salary_status
+103,Amit,30,IT,45000,5,540000,High salary
+104,Priya,32,Finance,52000,7,624000,High salary
+106,Karan,35,IT,65000,10,780000,High salary
